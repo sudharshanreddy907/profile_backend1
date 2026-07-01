@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Config secrets
+.env
+
+# Local Databases & Indexes
+database/
+faiss.index
+metadata.pkl
+
+# IDE / System files
+.vscode/
+.idea/
+.DS_Store

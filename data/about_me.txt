@@ -1,0 +1,685 @@
+SUDHARSHAN REDDY NELATURI — COMPLETE PROFILE
+=============================================
+
+PERSONAL INFORMATION
+---------------------
+Full Name   : Sudharshan Reddy Nelaturi
+Email       : 2300080114aids@gmail.com
+Phone       : +91-9502585102
+LinkedIn    : linkedin.com/in/n-sudharshan
+GitHub      : github.com/sudharshan078
+LeetCode    : leetcode.com/u/KLU2300080114
+Location    : KL University, Andhra Pradesh, India
+
+ABOUT ME
+--------
+I am Sudharshan Reddy Nelaturi, an AI-driven Software Engineer specializing in building intelligent systems, agentic workflows, and scalable full-stack applications. I am currently pursuing a Bachelor of Technology in Artificial Intelligence and Data Science at KL University (2023–2027), maintaining a strong CGPA of 9.47+.
+
+My core expertise lies in Retrieval-Augmented Generation (RAG), Natural Language Processing (NLP), and agent-based AI architectures. I have hands-on experience designing and implementing hybrid RAG systems using vector databases, semantic search, and re-ranking techniques to build accurate and scalable AI solutions.
+
+I actively work with modern AI frameworks such as CrewAI, AutoGen, LangChain, and LangGraph to design autonomous systems capable of decision-making, tool usage, and workflow automation. I have developed multi-agent systems for applications like AutoML pipelines, document intelligence systems, and AI auditing solutions.
+
+In addition to AI, I build full-stack applications using React.js, FastAPI, and Spring Boot, ensuring seamless integration between intelligent backends and user-friendly interfaces.
+
+I am passionate about solving real-world problems using AI, optimizing system performance, and developing production-ready applications that are scalable, efficient, and impactful. I am actively seeking opportunities to contribute to AI-driven product development and grow as an AI Engineer.
+
+EDUCATION
+---------
+Degree      : Bachelor of Technology (B.Tech) in Artificial Intelligence and Data Science
+Institution : KL University
+Duration    : 2023 – 2027
+CGPA        : 9.47+ (strong and consistent academic performance)
+Key Subjects: Machine Learning, Data Structures, Algorithms, System Design, Deep Learning, NLP, DBMS, OOP
+
+Degree      : Intermediate — MPC (Mathematics, Physics, Chemistry)
+Institution : Narayana Junior College
+Year        : 2021 – 2023
+GPA         : 9.74
+
+Degree      : Secondary School Education (SSC)
+Institution : Sri Chaitanya School
+Year        : 2021
+GPA         : 5.89 / 6
+
+EXPERIENCE
+----------
+Role        : Project Head
+Organization: Intelligentsia Club, KL University
+Duration    : January 2024 – Present
+
+Responsibilities:
+- Led teams in developing scalable machine learning and software solutions.
+- Guided team members in model design, system architecture, and optimization techniques.
+- Designed and deployed AI agent-based systems including RAG-powered applications and autonomous workflows.
+- Built end-to-end machine learning pipelines covering data preprocessing, feature engineering, model training, and inference.
+- Mentored students in AI, LLMs, and production-level system development.
+- Strengthened leadership, system design, and collaborative development skills.
+
+PROJECTS
+--------
+
+1. AI-Powered Chat Application (2026)
+   Technologies: React.js, FastAPI, MongoDB, OpenAI API
+   - Built a real-time chat platform with AI-powered replies and smart conversation features.
+   - Implemented real-time messaging system with NLP-based AI responses.
+   - Built smart suggestions, auto-replies, and context-aware conversation handling.
+   - Used MongoDB for chat history storage.
+   - Developed a scalable backend using FastAPI.
+   - Integrated FastAPI backend services, authentication, and MongoDB-based storage.
+   Impact: Demonstrates integration of AI into real-world communication systems.
+
+2. EventConnect Web Application
+   Technologies: React.js, Spring Boot, MySQL
+   - A full-stack event management platform for event creation, user authentication, and participation.
+   - Implemented secure authentication and authorization.
+   - Designed event creation and management system.
+   - Built responsive frontend using React.js.
+   - Integrated backend APIs with Spring Boot.
+   - Used MySQL for database management.
+   Impact: Built a scalable system with clean frontend-backend architecture.
+
+3. Document QA System — RAG (2025)
+   Technologies: Python, FastAPI, LangChain, OpenAI API
+   - An AI-powered system that retrieves and answers questions from documents using advanced retrieval techniques.
+   - Implemented semantic search with vector databases.
+   - Designed hybrid retrieval combining vector search and keyword search.
+   - Developed context-aware answer generation.
+   - Applied chunking and re-ranking techniques.
+   - Built backend using FastAPI and LangChain.
+   Impact: Demonstrates deep understanding of RAG pipelines and NLP systems.
+
+4. AI Expense Categorizer
+   Technologies: Python, Scikit-learn, REST APIs
+   - A machine learning-based system that automatically categorizes financial transactions.
+   - Implemented automatic expense classification.
+   - Performed feature extraction and preprocessing.
+   - Improved prediction accuracy using ML models.
+   - Integrated REST APIs for real-time predictions.
+   Impact: Real-world finance application using machine learning.
+
+5. Auto-ML System
+   Technologies: Python, MLflow, Scikit-learn
+   - An automated system for training, tuning, and evaluating machine learning models.
+   - Built automated model training pipelines.
+   - Integrated MLflow for experiment tracking.
+   - Enabled model comparison and evaluation.
+   - Reduced manual effort in ML workflows.
+   Impact: Accelerated ML experimentation and deployment.
+
+6. Stock Price Prediction using Machine Learning (2025)
+   Technologies: Python, Scikit-learn, Pandas, XGBoost
+   - Developed a stock price prediction system using historical market data and ML models.
+   - Performed preprocessing, feature engineering, and evaluation using Scikit-learn.
+   - Implemented Logistic Regression, SVM, and XGBoost for prediction analysis.
+   Impact: Applied ML to real-world financial data forecasting.
+
+TECHNICAL SKILLS
+----------------
+Programming Languages : Python, C, SQL
+Frontend Development  : React.js, HTML, CSS
+Backend Development   : FastAPI, Spring Boot, REST APIs
+Core CS Concepts      : Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), DBMS, System Design
+AI & Machine Learning : Machine Learning, Deep Learning, NLP, Transformers, RAG, Prompt Engineering
+Agentic AI Frameworks : LangChain, CrewAI, AutoGen, LangGraph
+AI Libraries & Tools  : Scikit-learn, TensorFlow, Pandas, NumPy, OpenAI API
+Databases             : MySQL, MongoDB, Vector Databases (FAISS, Weaviate)
+Tools & Platforms     : Git, GitHub, Postman, AWS (EC2, S3, Cloud Practitioner basics), MLflow
+
+HACKATHONS & EXTRACURRICULAR
+-----------------------------
+
+Smart India Hackathon (SIH):
+- Developed an AI-powered Tutor system that generates personalized learning plans and recommends curated resources based on user preferences.
+- Designed an intelligent recommendation system.
+- Enabled collaborative learning across institutions.
+- Focused on solving real-world educational problems.
+
+AgentThon — Google Developer Groups (GDG):
+- Built an AI Auditing Agent to analyze bills, detect inconsistencies, and automate sanction letter generation.
+- Implemented autonomous AI workflows.
+- Automated auditing and approval processes.
+- Improved efficiency using intelligent decision-making.
+
+Workshops & Technical Events:
+- Actively participated in AI/ML workshops and technical seminars focusing on Machine Learning, Deep Learning, NLP, and Agentic AI systems.
+- Explored advanced AI concepts including RAG and LLMs.
+- Worked on real-world problem-solving scenarios.
+- Gained exposure to industry-level tools and frameworks.
+
+ACHIEVEMENTS
+------------
+- Solved 200+ problems on LeetCode, demonstrating strong problem-solving skills in data structures and algorithms.
+- Designed and implemented RAG systems with hybrid search (vector + keyword).
+- Built autonomous AI agents using CrewAI and AutoGen.
+- Developed end-to-end ML pipelines including preprocessing, training, and inference.
+- Integrated AI systems into real-world applications such as chat systems, document QA, and auditing systems.
+- Worked with vector databases like FAISS and Weaviate for scalable semantic search.
+- Optimized system performance through debugging, model tuning, and efficient API design.
+- Built scalable full-stack applications integrating React.js with AI-powered backends.
+- Maintained CGPA of 9.47+ at KL University in B.Tech AI and Data Science.
+- Scored GPA of 9.74 in Intermediate (MPC) at Narayana Junior College.
+
+CERTIFICATIONS
+--------------
+- Python (Basic) — HackerRank (2023)
+- Machine Learning Specialization — Coursera (2024)
+- Salesforce AI Associate (2024)
+- AWS Cloud Practitioner — In Progress
+
+GOALS & INTERESTS
+-----------------
+- I am seeking opportunities as an AI Engineer or Software Developer focused on AI-driven products.
+- I am interested in RAG systems, agentic AI, LLM applications, and full-stack AI development.
+- I aim to build production-ready AI systems that solve real-world problems at scale.
+- I enjoy mentoring peers, participating in hackathons, and continuously learning new AI tools and frameworks.
+
+FREQUENTLY ASKED QUESTIONS (RAG CONTEXT)
+-----------------------------------------
+Q: What is your name?
+A: My name is Sudharshan Reddy Nelaturi.
+
+Q: Where do you study?
+A: I study at KL University, pursuing B.Tech in Artificial Intelligence and Data Science (2023–2027).
+
+Q: What is your CGPA?
+A: My current CGPA at KL University is 9.47+.
+
+Q: What are your main skills?
+A: My main skills include Python, RAG systems, LangChain, CrewAI, AutoGen, FastAPI, React.js, Machine Learning, Deep Learning, NLP, and vector databases.
+
+Q: What projects have you built?
+A: I have built an AI Chat Application, Document QA RAG System, EventConnect Web App, AI Expense Categorizer, Auto-ML System, and Stock Price Prediction System.
+
+Q: What is your experience?
+A: I am the Project Head at Intelligentsia Club, KL University since January 2024, where I lead AI development teams and build intelligent systems.
+
+Q: What hackathons have you participated in?
+A: I participated in Smart India Hackathon (SIH) and AgentThon by Google Developer Groups (GDG).
+
+Q: What are your certifications?
+A: Python Basic (HackerRank), Machine Learning Specialization (Coursera), Salesforce AI Associate, and AWS Cloud Practitioner (in progress).
+
+Q: How many LeetCode problems have you solved?
+A: I have solved 200+ problems on LeetCode.
+
+Q: What AI frameworks do you use?
+A: I use LangChain, CrewAI, AutoGen, and LangGraph for building agentic AI systems.
+
+Q: What databases do you work with?
+A: I work with MySQL, MongoDB, FAISS, and Weaviate (vector databases).
+
+Q: What is your email or contact?
+A: Email: 2300080114aids@gmail.com | Phone: +91-9502585102 | LinkedIn: linkedin.com/in/n-sudharshan
+
+Q: Are you looking for a job or internship?
+A: Yes, I am actively seeking opportunities as an AI Engineer or Software Developer to contribute to AI-driven product development.
+
+Q: What is RAG and have you worked on it?
+A: RAG stands for Retrieval-Augmented Generation. Yes, I have hands-on experience building hybrid RAG systems using vector databases, semantic search, re-ranking techniques, LangChain, and FastAPI.
+
+Q: What is your GitHub?
+A: github.com/sudharshan078
+
+Q: What is your LinkedIn?
+A: linkedin.com/in/n-sudharshan
+
+
+
+
+
+SUDHARSHAN REDDY NELATURI — COMPLETE PROFILE
+=============================================
+
+PERSONAL INFORMATION
+---------------------
+Full Name   : Sudharshan Reddy Nelaturi
+Email       : 2300080114aids@gmail.com
+Phone       : +91-9502585102
+LinkedIn    : linkedin.com/in/n-sudharshan
+GitHub      : github.com/sudharshan078
+LeetCode    : leetcode.com/u/KLU2300080114
+Location    : KL University, Andhra Pradesh, India
+
+My name is Sudharshan Reddy Nelaturi. You can contact me at 2300080114aids@gmail.com
+or call me at +91-9502585102. My LinkedIn profile is linkedin.com/in/n-sudharshan and
+my GitHub is github.com/sudharshan078. I also solve coding problems on LeetCode at
+leetcode.com/u/KLU2300080114.
+
+ABOUT ME
+--------
+I am Sudharshan Reddy Nelaturi, an AI-driven Software Engineer specializing in building
+intelligent systems, agentic workflows, and scalable full-stack applications. I am
+passionate about Artificial Intelligence, Machine Learning, and building real-world
+production-ready software that solves meaningful problems.
+
+I am currently pursuing a Bachelor of Technology in Artificial Intelligence and Data
+Science at KL University from 2023 to 2027. I have consistently maintained an excellent
+academic record with a CGPA of 9.47 plus, which reflects my strong dedication and
+understanding of core technical subjects.
+
+My core area of expertise is Retrieval-Augmented Generation, commonly known as RAG.
+RAG is a technique that combines information retrieval from a knowledge base with a
+language model to generate accurate, context-grounded answers. I have hands-on
+experience designing and implementing hybrid RAG systems that use vector databases for
+semantic search and BM25 keyword search together to improve retrieval quality. I also
+apply re-ranking techniques to further improve the precision of retrieved results before
+sending them to the language model.
+
+I have strong experience in Natural Language Processing, which involves teaching
+computers to understand human language. This includes working with transformers,
+embeddings, text chunking, and prompt engineering. I use frameworks like LangChain to
+build NLP-powered pipelines and applications.
+
+I design and build autonomous AI agent systems using frameworks like CrewAI, AutoGen,
+and LangGraph. These agentic systems can make decisions, use tools, call APIs, and
+automate complex multi-step workflows without human intervention. I have built
+multi-agent systems for use cases like document intelligence, AutoML pipelines, and
+AI-powered auditing solutions.
+
+Beyond AI, I am also a full-stack developer. I build complete web applications with
+React.js on the frontend and FastAPI or Spring Boot on the backend. I integrate AI
+models and APIs into these applications to make them intelligent and interactive.
+
+I am actively seeking opportunities as an AI Engineer or Software Developer where I can
+apply my skills in RAG, LLMs, agentic AI, and full-stack development to build impactful
+products.
+
+EDUCATION
+---------
+I am currently pursuing a Bachelor of Technology, also called B.Tech, in Artificial
+Intelligence and Data Science from KL University. My course started in 2023 and will
+end in 2027. My current CGPA is 9.47 plus, which is consistently high throughout my
+semesters. My B.Tech program covers subjects including Machine Learning, Deep Learning,
+Natural Language Processing, Data Structures and Algorithms, Object-Oriented Programming,
+Database Management Systems, System Design, and Statistics. KL University is located in
+Andhra Pradesh, India and is a well-known technical university.
+
+Before joining KL University, I completed my Intermediate education in the MPC stream,
+which stands for Mathematics, Physics, and Chemistry, from Narayana Junior College. I
+studied there from 2021 to 2023 and secured a GPA of 9.74, which is an outstanding
+score showing my strong analytical and problem-solving foundation.
+
+Before that, I completed my Secondary School Education, also known as 10th grade or SSC,
+from Sri Chaitanya School in 2021. I scored a GPA of 5.89 out of 6, which builds my
+core academic foundation. Sri Chaitanya is a well-known educational institution in
+Andhra Pradesh.
+
+Overall, my academic journey shows strong growth from school to junior college to
+university, with increasing specialization in Artificial Intelligence and Data Science.
+
+EXPERIENCE
+----------
+Role        : Project Head
+Organization: Intelligentsia Club, KL University
+Duration    : January 2024 to Present
+
+I serve as Project Head at the Intelligentsia Club at KL University. This is a
+technical student club focused on AI and software development. I have been in this
+role since January 2024 and continue to hold this position.
+
+As Project Head, I lead and manage teams of students working on AI and software
+projects. My responsibilities include planning project architecture, guiding team
+members on model design and system design, reviewing code, and ensuring that projects
+are completed to a high standard.
+
+I have designed and deployed multiple AI agent-based systems in this role, including
+RAG-powered question answering applications and autonomous workflow systems that
+automate decision-making processes. These systems were built using Python, LangChain,
+FastAPI, and vector databases.
+
+I build complete end-to-end machine learning pipelines as part of my work. This
+includes data collection, data preprocessing and cleaning, feature engineering, model
+selection, model training, hyperparameter tuning, model evaluation, and deployment.
+
+I also mentor junior students and club members in topics like Artificial Intelligence,
+Large Language Models (LLMs), RAG systems, Python programming, and how to build
+production-level AI applications. I teach them how to go beyond theory and implement
+real AI systems that work in practice.
+
+This role has significantly developed my leadership skills, technical communication,
+system design thinking, and ability to work collaboratively in a team environment.
+
+PROJECTS
+--------
+
+PROJECT 1: AI-Powered Chat Application (2026)
+Technologies Used: React.js, FastAPI, MongoDB, OpenAI API
+
+The AI-Powered Chat Application is a real-time chat platform that integrates AI
+features to enhance user interaction and enable intelligent communication. This project
+demonstrates my ability to combine frontend development, backend APIs, databases, and
+AI models into a single production-ready application.
+
+I implemented a real-time messaging system that allows users to send and receive
+messages instantly. I integrated NLP-based AI responses powered by the OpenAI API so
+that the chat application can understand user messages and generate intelligent replies.
+The system also features smart suggestions that recommend what the user might want to
+say next, and auto-reply functionality that can respond automatically in certain contexts.
+
+The application handles context-aware conversation, meaning it remembers the history of
+the conversation and uses that context to generate better and more relevant responses.
+I used MongoDB as the database to store all chat history persistently. The backend was
+developed using FastAPI, which provides a fast and efficient Python-based REST API
+server. The frontend was built using React.js, providing a responsive and interactive
+user interface.
+
+This project shows my skills in full-stack development with AI integration, real-time
+systems, API design, and working with language models in production.
+
+PROJECT 2: EventConnect Web Application
+Technologies Used: React.js, Spring Boot, MySQL
+
+EventConnect is a full-stack event management web application that allows users to
+create, manage, and participate in events. This project demonstrates my ability to
+build complete web applications with secure authentication and a clean architecture.
+
+I implemented secure user authentication and authorization, meaning users can register,
+log in, and only access the features they are permitted to use. I designed a complete
+event creation and management system where organizers can create events, set details,
+and manage participants.
+
+The frontend was built using React.js, making the user interface responsive and
+mobile-friendly. The backend was developed using Spring Boot, which is a popular Java
+framework for building production-ready REST APIs. I integrated the frontend and backend
+through well-designed REST APIs. MySQL was used as the relational database for storing
+all user data, event information, and participation records.
+
+This project shows my knowledge of Java backend development with Spring Boot, frontend
+development with React.js, relational databases with MySQL, and secure API design.
+
+PROJECT 3: Document Question Answering System using RAG (2025)
+Technologies Used: Python, FastAPI, LangChain, OpenAI API, Vector Databases
+
+The Document QA System is an AI-powered question answering application that can read
+documents and accurately answer questions about the content of those documents. This is
+one of my most important projects because it directly demonstrates my expertise in
+Retrieval-Augmented Generation, or RAG.
+
+In this project, I implemented semantic search using vector databases. Documents are
+split into smaller text chunks, and each chunk is converted into a numerical vector
+called an embedding using an embedding model. These embeddings are stored in a vector
+database. When a user asks a question, the question is also converted into an embedding,
+and the system searches the vector database for the most similar chunks. This is called
+semantic search because it finds chunks that are similar in meaning, not just in exact
+words.
+
+I designed a hybrid retrieval system that combines vector-based semantic search with
+BM25 keyword search. This combination ensures that both semantically similar chunks and
+keyword-matching chunks are retrieved, giving the system much better coverage and
+accuracy than using either method alone.
+
+I developed context-aware answer generation, meaning the retrieved chunks are passed to
+a language model as context, and the language model generates an accurate answer based
+on that context. I applied chunking strategies to split documents optimally, and
+re-ranking techniques to reorder retrieved chunks by their relevance before passing them
+to the language model.
+
+The backend was built using FastAPI and LangChain. LangChain is a popular Python
+framework for building LLM-powered applications and RAG pipelines.
+
+This project demonstrates my deep understanding of how RAG systems work, from document
+ingestion to retrieval to answer generation.
+
+PROJECT 4: AI Expense Categorizer
+Technologies Used: Python, Scikit-learn, Pandas, REST APIs
+
+The AI Expense Categorizer is a machine learning-based system that automatically
+classifies financial transactions into categories such as food, travel, utilities, and
+entertainment. This project shows my ability to apply machine learning to solve a
+practical, real-world finance problem.
+
+I implemented automatic expense classification by training machine learning models on
+labeled transaction data. I performed feature extraction from raw transaction
+descriptions, amounts, and dates. I also did data preprocessing including handling
+missing values, encoding categorical data, and normalizing numerical features.
+
+I improved prediction accuracy through model selection and comparison, choosing the best
+performing algorithm. I integrated REST APIs so that the model can receive transaction
+data in real time and return the predicted category instantly.
+
+This project demonstrates my knowledge of classical machine learning, feature
+engineering, data preprocessing, model evaluation, and API integration.
+
+PROJECT 5: Auto-ML System
+Technologies Used: Python, MLflow, Scikit-learn
+
+The Auto-ML System is an automated machine learning platform that handles the entire
+process of training, tuning, and evaluating machine learning models without requiring
+manual effort for each step. This project demonstrates my understanding of MLOps and
+automated AI workflows.
+
+I built automated model training pipelines that can take in a dataset, automatically
+select appropriate algorithms, train multiple models, and compare their performance. I
+integrated MLflow, which is a popular open-source platform for tracking machine learning
+experiments, logging parameters, metrics, and artifacts.
+
+The system enables easy model comparison and evaluation by storing all experiment
+results in MLflow so that the best model can be identified and selected. It significantly
+reduces the manual effort required in typical ML workflows, making it easier to iterate
+and improve models quickly.
+
+This project shows my knowledge of MLOps practices, experiment tracking, automated
+pipelines, and production-ready machine learning system design.
+
+PROJECT 6: Stock Price Prediction using Machine Learning (2025)
+Technologies Used: Python, Scikit-learn, Pandas, XGBoost
+
+The Stock Price Prediction system uses historical stock market data and machine learning
+models to predict future stock price movements. This project demonstrates my ability to
+apply machine learning to time-series financial data.
+
+I collected and preprocessed historical market data using Pandas, performing feature
+engineering to extract meaningful indicators from raw price and volume data. I
+implemented multiple machine learning algorithms including Logistic Regression, Support
+Vector Machines (SVM), and XGBoost, and compared their performance on the prediction
+task.
+
+I evaluated the models using standard metrics and selected the best performing model
+for prediction. This project shows my knowledge of supervised learning, time-series
+data, XGBoost, and data analysis with Pandas and Scikit-learn.
+
+TECHNICAL SKILLS
+----------------
+My programming languages include Python, C, and SQL. Python is my primary language and
+I use it for AI, machine learning, data processing, and backend development.
+
+For frontend development I use React.js, HTML, and CSS to build responsive and
+interactive user interfaces.
+
+For backend development I use FastAPI, which is a modern Python web framework, and
+Spring Boot, which is a Java-based framework. I design and build REST APIs for
+connecting frontends to backends and for serving AI models.
+
+My core computer science knowledge includes Data Structures and Algorithms (DSA),
+Object-Oriented Programming (OOP), Database Management Systems (DBMS), and System
+Design. These fundamentals are essential for building efficient and scalable software.
+
+In Artificial Intelligence and Machine Learning I have experience with Machine Learning,
+Deep Learning, Natural Language Processing (NLP), Transformers, Retrieval-Augmented
+Generation (RAG), and Prompt Engineering. I know how to build, train, evaluate, and
+deploy ML models.
+
+My agentic AI frameworks include LangChain for building LLM-powered chains and RAG
+pipelines, CrewAI for multi-agent collaboration, AutoGen for autonomous agent
+conversations, and LangGraph for building stateful agent workflows.
+
+My AI libraries and tools include Scikit-learn for classical machine learning, TensorFlow
+for deep learning, Pandas for data manipulation, NumPy for numerical computation, and
+the OpenAI API for language model integration.
+
+My database experience includes MySQL for relational data, MongoDB for document-based
+NoSQL storage, FAISS for local vector similarity search, and Weaviate for production
+vector database use cases.
+
+My development tools and platforms include Git and GitHub for version control, Postman
+for API testing, AWS including EC2 and S3 for cloud deployment, and MLflow for
+experiment tracking.
+
+HACKATHONS
+----------
+
+Smart India Hackathon (SIH):
+Smart India Hackathon is one of the largest national-level hackathons in India organized
+by the Government of India. I participated in SIH and developed an AI-powered Tutor
+system. This system generates personalized learning plans for students based on their
+preferences, goals, and learning pace. It also recommends curated educational resources
+to help students learn more effectively.
+
+The system uses an intelligent recommendation engine that understands what a student
+needs and suggests the most relevant content. It also enables collaborative learning
+across different institutions, allowing students from different colleges to learn
+together. The project focused on solving a real and important educational problem using
+AI, making quality education more accessible and personalized.
+
+AgentThon — Google Developer Groups (GDG):
+AgentThon is a hackathon organized by Google Developer Groups focused on building AI
+agent-based applications. I participated in AgentThon and built an AI Auditing Agent.
+This agent is designed to analyze financial bills and invoices, detect inconsistencies
+or errors in billing, and automatically generate sanction letters based on the audit
+results.
+
+The agent works autonomously, meaning it can perform the entire auditing workflow
+without human intervention. It uses intelligent decision-making to identify problems
+and generate appropriate documentation. This project demonstrated my ability to build
+practical autonomous AI agents that automate complex real-world business processes.
+
+Workshops and Technical Events:
+I have actively participated in multiple AI and ML workshops and technical seminars.
+These events focused on topics including Machine Learning, Deep Learning, Natural
+Language Processing, and Agentic AI systems. I explored advanced concepts like RAG,
+Large Language Models, and how to build production AI applications. I also worked on
+real-world problem-solving challenges and gained exposure to industry-level tools and
+frameworks used in professional AI development.
+
+ACHIEVEMENTS
+------------
+I have solved more than 200 problems on LeetCode, which is a competitive coding
+platform. This demonstrates my strong problem-solving ability, algorithmic thinking,
+and knowledge of data structures such as arrays, trees, graphs, dynamic programming,
+and more.
+
+I have designed and implemented complete RAG systems with hybrid search combining
+vector-based semantic search and BM25 keyword search. This is a specialized and
+advanced skill in the AI field.
+
+I have built autonomous AI agents using CrewAI and AutoGen frameworks, demonstrating
+my ability to create systems that can reason, plan, and act independently.
+
+I have developed complete end-to-end machine learning pipelines covering the full
+workflow from raw data preprocessing through feature engineering, model training,
+hyperparameter tuning, evaluation, and deployment.
+
+I have integrated AI systems into real-world applications across domains including
+chat systems, document question answering, and auditing automation.
+
+I have worked with vector databases including FAISS and Weaviate for building scalable
+semantic search systems.
+
+I have built scalable full-stack applications that combine React.js frontends with
+AI-powered FastAPI backends.
+
+I maintain a CGPA of 9.47 plus at KL University, reflecting consistent academic
+excellence in my B.Tech program in Artificial Intelligence and Data Science.
+
+I scored a GPA of 9.74 in my Intermediate MPC studies at Narayana Junior College.
+
+CERTIFICATIONS
+--------------
+Python Basic Certification from HackerRank (2023): This certification validates my
+foundational Python programming skills including syntax, data types, control flow,
+functions, and basic problem solving.
+
+Machine Learning Specialization from Coursera (2024): This is a comprehensive
+certification covering supervised learning, unsupervised learning, neural networks, and
+best practices in machine learning, offered by Andrew Ng and DeepLearning.AI.
+
+Salesforce AI Associate Certification (2024): This certification validates my
+understanding of AI concepts within the Salesforce ecosystem, including how AI is
+applied in CRM and business software.
+
+AWS Cloud Practitioner (In Progress): I am currently preparing for the AWS Cloud
+Practitioner certification, which covers cloud computing fundamentals, AWS services
+including EC2 and S3, cloud security, and pricing models.
+
+GOALS AND CAREER INTERESTS
+---------------------------
+I am actively looking for job opportunities or internships as an AI Engineer or Software
+Developer. I want to work on AI-driven products and systems that have real impact.
+My specific interests include building RAG systems, designing agentic AI workflows,
+working with Large Language Models, and developing full-stack AI applications.
+
+I want to grow into a role where I can design and build production-scale AI systems,
+lead technical teams, and contribute to products that use AI to solve meaningful
+problems. I am open to roles in AI research, AI engineering, backend development with
+AI integration, and full-stack development.
+
+I enjoy hackathons, technical workshops, mentoring peers, and continuously learning new
+tools and technologies in the fast-moving AI field.
+
+FREQUENTLY ASKED QUESTIONS
+---------------------------
+Q: What is your name?
+A: My name is Sudharshan Reddy Nelaturi.
+
+Q: Where do you study or what college do you go to?
+A: I study at KL University, pursuing B.Tech in Artificial Intelligence and Data Science from 2023 to 2027.
+
+Q: What is your CGPA or GPA?
+A: My current CGPA at KL University is 9.47 plus. In Intermediate I scored 9.74 and in SSC I scored 5.89 out of 6.
+
+Q: What are your main technical skills?
+A: My main skills include Python, RAG systems, LangChain, CrewAI, AutoGen, LangGraph, FastAPI, React.js, Machine Learning, Deep Learning, NLP, and vector databases like FAISS and Weaviate.
+
+Q: Tell me about your projects.
+A: I have built six main projects: an AI Chat Application, a Document QA RAG System, the EventConnect Web App, an AI Expense Categorizer, an Auto-ML System, and a Stock Price Prediction System.
+
+Q: What is your work experience?
+A: I am the Project Head at Intelligentsia Club, KL University since January 2024. I lead teams in building AI and software systems.
+
+Q: What hackathons have you participated in?
+A: I participated in Smart India Hackathon where I built an AI Tutor system, and AgentThon by Google Developer Groups where I built an AI Auditing Agent.
+
+Q: What certifications do you have?
+A: I have Python Basic from HackerRank, Machine Learning Specialization from Coursera, Salesforce AI Associate, and I am currently pursuing AWS Cloud Practitioner.
+
+Q: How many LeetCode problems have you solved?
+A: I have solved more than 200 problems on LeetCode.
+
+Q: What AI frameworks do you use?
+A: I use LangChain, CrewAI, AutoGen, and LangGraph for building agentic and LLM-powered AI systems.
+
+Q: What databases do you work with?
+A: I work with MySQL, MongoDB, FAISS, and Weaviate including vector databases for semantic search.
+
+Q: What is your email or how can I contact you?
+A: My email is 2300080114aids@gmail.com, my phone is plus 91-9502585102, and my LinkedIn is linkedin.com/in/n-sudharshan.
+
+Q: Are you looking for a job or internship?
+A: Yes, I am actively seeking opportunities as an AI Engineer or Software Developer to contribute to AI-driven product development.
+
+Q: What is RAG and have you worked on it?
+A: RAG stands for Retrieval-Augmented Generation. It is a technique that combines document retrieval with a language model to generate accurate answers grounded in real data. Yes, I have extensive hands-on experience building hybrid RAG systems using vector databases, semantic search, BM25 keyword search, re-ranking, LangChain, and FastAPI.
+
+Q: What is your GitHub profile?
+A: My GitHub is github.com/sudharshan078.
+
+Q: What is your LinkedIn?
+A: My LinkedIn is linkedin.com/in/n-sudharshan.
+
+Q: What programming languages do you know?
+A: I primarily use Python. I also know C and SQL.
+
+Q: What is your strongest area?
+A: My strongest area is AI engineering, specifically RAG systems, agentic AI using LangChain and CrewAI, and integrating AI into full-stack applications using FastAPI and React.js.
+
+Q: Have you worked with vector databases?
+A: Yes, I have worked with FAISS for local vector search and Weaviate for production-scale vector database use cases. I use these in building RAG and semantic search systems.
+
+Q: What is your role at Intelligentsia Club?
+A: I am the Project Head at Intelligentsia Club at KL University since January 2024. I lead teams, mentor students, and build AI and software projects.
+
+Q: What deep learning frameworks do you use?
+A: I use TensorFlow for deep learning and Scikit-learn for classical machine learning.
+
+Q: Do you have cloud experience?
+A: Yes, I have basic AWS experience including EC2 and S3. I am currently pursuing the AWS Cloud Practitioner certification.
